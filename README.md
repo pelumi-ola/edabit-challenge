@@ -32,5 +32,6 @@ The **./image/image.png** folder contains a screenshot of my Edabit profile show
 
 ## Notes
 
-- The screenshot serves as proof of participation and progress.
+- The screenshot serves as proof of participation and progress of the exercise
 - Challenges were attempted across different levels to maximize learning and points earned.
+- The screenshot shows the evidence that the challenge was attempted 
